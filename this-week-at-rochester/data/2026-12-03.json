@@ -1,0 +1,638 @@
+{
+  "week_start": "2026-12-03",
+  "week_end": "2026-12-10",
+  "timezone": "America/New_York",
+  "generated": "2026-12-03",
+  "event_count": 69,
+  "events": [
+    {
+      "date": "2026-12-03",
+      "category": "SPORTS",
+      "title": "Women’s Swimming and Diving at Ithaca College Bomber Invitational",
+      "when_where": "5:00 PM · AWAY · Ithaca, NY",
+      "description": "Opening session of the three-day Bomber Invitational; the current live-coverage page supersedes the static schedule’s older 9:00 AM entry.",
+      "url": "https://uofrathletics.com/coverage",
+      "status": null
+    },
+    {
+      "date": "2026-12-03",
+      "category": "SPORTS",
+      "title": "Men’s Swimming and Diving at Ithaca College Bomber Invitational",
+      "when_where": "5:00 PM · AWAY · Ithaca, NY",
+      "description": "Opening session of the Bomber Invitational; official live coverage confirms the updated time.",
+      "url": "https://uofrathletics.com/coverage",
+      "status": null
+    },
+    {
+      "date": "2026-12-03",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Coffee with Homer",
+      "when_where": "9:00 AM · Wilson Commons 409, Havens Lounge",
+      "description": "Morning coffee with Dean of Students Homer and a Religion and Classics conversation.",
+      "url": "https://events.rochester.edu/event/coffee-with-homer",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "MUSIC",
+      "title": "Eastman @ Washington Square: Cantilena Trio",
+      "when_where": "12:15 PM · First Universalist Church of Rochester",
+      "description": "Beethoven’s “Archduke” Piano Trio; tickets are not required.",
+      "url": "https://www.esm.rochester.edu/esm-event/eastman-washington-square-cantilena-trio-majesty-reflection-and-verve/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "MUSIC",
+      "title": "Music for Two Euphoniums",
+      "when_where": "1:00–2:00 PM · Strong Memorial Hospital Interfaith Chapel",
+      "description": "Eastman students Jane Altenbach and Nathanael Kumar perform classical and folk music.",
+      "url": "https://events.rochester.edu/event/smh-interfaith-chapel-music-for-two-euphoniums",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ARTS",
+      "title": "Merry MAG Member Night",
+      "when_where": "5:00–7:00 PM · Memorial Art Gallery",
+      "description": "Cocoa, cookies, art projects, trunk shows, and member shopping discounts; a free member ticket is required.",
+      "url": "https://mag.rochester.edu/event/merry-mag-member-night/",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ARTS",
+      "title": "Fall 2026 Writer’s Lounge",
+      "when_where": "5:00–7:00 PM · Humanities Center Lounge, Rush Rhees Library",
+      "description": "An evening gathering for campus writers.",
+      "url": "https://events.rochester.edu/event/fall-2026-writers-lounge",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "ARTS",
+      "title": "MAG Highlights Tour",
+      "when_where": "6:45–7:45 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "A drop-in docent tour, included with museum admission and subject to docent availability.",
+      "url": "https://mag.rochester.edu/event/mag-highlights-tour/2026-12-03/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "MUSIC",
+      "title": "Student Recital: Yanhe (Lisa) Lei, jazz voice",
+      "when_where": "8:30 PM · Howard Hanson Hall",
+      "description": "An Eastman student recital; tickets are not required.",
+      "url": "https://www.esm.rochester.edu/esm-event/student-non-degree-recital-yanhe-lisa-lei-jazz-voice/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Late Night × Quiz Bowl: Trivia Night",
+      "when_where": "10:00–11:00 PM · CampusGroups location not exposed publicly",
+      "description": "Late Night and Quiz Bowl host Thursday trivia.",
+      "url": "https://ccc.rochester.edu/latenight/events/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "SPORTS",
+      "title": "Men’s and Women’s Swimming and Diving at Ithaca Bomber Invitational",
+      "when_where": "10:00 AM and 5:00 PM · AWAY · Ithaca, NY",
+      "description": "Friday preliminaries and finals for both Rochester teams.",
+      "url": "https://uofrathletics.com/coverage",
+      "status": null
+    },
+    {
+      "date": "2026-12-04",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Holiday Shopping Fair",
+      "when_where": "10:00 AM–4:00 PM · Wilson Commons, Hirst Lounge",
+      "description": "Campus holiday vendors in Wilson Commons.",
+      "url": "https://events.rochester.edu/event/holiday-shopping-fair",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "ARTS",
+      "title": "MAG Highlights Tour",
+      "when_where": "11:15 AM–12:15 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "A docent-led collection tour included with museum admission.",
+      "url": "https://mag.rochester.edu/event/mag-highlights-tour-2/2026-12-04/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TALKS / LECTURES",
+      "title": "Open Scholarship Awards Information Session",
+      "when_where": "11:00 AM–12:00 PM · Virtual",
+      "description": "River Campus Libraries explains the 2027 awards cycle for PhD students.",
+      "url": "https://events.rochester.edu/event/open-scholarship-awards-for-phd-students-information-session-for-the-2027-cycle",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TALKS / LECTURES",
+      "title": "Operations Research Seminar: Gesualdo Scutari",
+      "when_where": "1:30–2:30 PM · Wegmans Hall 1400 · stream available",
+      "description": "A Goergen Institute operations-research seminar.",
+      "url": "https://events.rochester.edu/event/operations-research-seminar-series-gesualdo-scutari",
+      "status": null
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TALKS / LECTURES",
+      "title": "AI Forum: Teaching and Learning Responsibly with AI",
+      "when_where": "4:00–5:30 PM · Hutchison Hall, Hubbell Auditorium",
+      "description": "A campus forum on responsible uses of AI in teaching and learning.",
+      "url": "https://events.rochester.edu/event/teaching-and-learning-responsibly-with-ai-panel",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "TALKS / LECTURES",
+      "title": "Analyzing Musical Instruments as Music Theory",
+      "when_where": "4:00–5:30 PM · Eastman School of Music 305",
+      "description": "Megan Lavengood discusses instrumental affordances and contemporary music theory.",
+      "url": "https://events.rochester.edu/event/analyzing-musical-instruments-as-music-theory",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Fulbright End of Program Reception",
+      "when_where": "5:00–7:00 PM · Rush Rhees Library, Hawkins-Carlson Room",
+      "description": "A reception closing the fall Fulbright program.",
+      "url": "https://events.rochester.edu/event/fulbright-end-of-program-reception",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "MUSIC",
+      "title": "Eastman Jazz Club",
+      "when_where": "6:30 PM · Sproull Atrium",
+      "description": "A free Eastman jazz performance.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-04",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "SPORTS",
+      "title": "Women’s Basketball at Hamilton College",
+      "when_where": "7:00 PM · AWAY · Clinton, NY; venue not specified on Rochester’s schedule",
+      "description": "The undefeated Yellowjackets visit Hamilton.",
+      "url": "https://uofrathletics.com/sports/womens-basketball/schedule/2026-27",
+      "status": null
+    },
+    {
+      "date": "2026-12-04",
+      "category": "MUSIC",
+      "title": "Chris Thile and Aoife O’Donovan: Wassail!",
+      "when_where": "7:30 PM · Kodak Hall at Eastman Theatre",
+      "description": "A festive Eastman Presents program from two of contemporary acoustic music’s leading artists.",
+      "url": "https://www.esm.rochester.edu/esm-event/eastman-presents-chris-thile-and-aoife-odonovan-wassail/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "MUSIC",
+      "title": "Collegium Musicum",
+      "when_where": "7:30 PM · Kilbourn Hall · livestream available",
+      "description": "Eastman’s early-music ensemble performs.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-04",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Late Night Video Games Night",
+      "when_where": "9:00–11:00 PM · CampusGroups location not exposed publicly",
+      "description": "Late Night hosts an evening of video games.",
+      "url": "https://ccc.rochester.edu/latenight/events/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "SPORTS",
+      "title": "Men’s and Women’s Swimming and Diving at Ithaca Bomber Invitational",
+      "when_where": "10:00 AM and 5:00 PM · AWAY · Ithaca, NY",
+      "description": "Final day sessions for both Rochester teams.",
+      "url": "https://uofrathletics.com/coverage",
+      "status": null
+    },
+    {
+      "date": "2026-12-05",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Incentivizing the Future: AI in Education",
+      "when_where": "12:00–2:00 PM · Mack Center",
+      "description": "A student-led discussion on college, classes, and incentives in the age of AI; snacks and Medallion Level 1 credit.",
+      "url": "https://rochesterrizzo.github.io/Rizzo-Hours/#incentivizing-the-future",
+      "status": null
+    },
+    {
+      "date": "2026-12-05",
+      "category": "ARTS",
+      "title": "ASL-Guided Tour: “to everything there is a season”",
+      "when_where": "1:00–2:00 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "An ASL-guided tour of Hugo McCloud’s exhibition.",
+      "url": "https://mag.rochester.edu/event/asl-guided-tour-to-everything-there-is-a-season/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "SPORTS",
+      "title": "Men’s Basketball vs. Middlebury College",
+      "when_where": "2:00 PM · HOME · Louis Alexander Palestra",
+      "description": "Rochester opens the UAA Challenge against Middlebury.",
+      "url": "https://uofrathletics.com/sports/2026/8/5/2026-uaa-challenge.aspx",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "THEATER / DANCE",
+      "title": "Moving Memories",
+      "when_where": "2:00–3:00 PM · Spurrier Hall dance performance space",
+      "description": "Students and Oasis Rochester members share their culminating intergenerational dance project; a reception follows.",
+      "url": "https://events.rochester.edu/event/moving-memories",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "SPORTS",
+      "title": "Carnegie Mellon vs. SUNY Geneseo",
+      "when_where": "4:00 PM · NEUTRAL · Louis Alexander Palestra",
+      "description": "Second game of the Rochester-hosted UAA Challenge.",
+      "url": "https://uofrathletics.com/sports/2026/8/5/2026-uaa-challenge.aspx",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "MUSIC",
+      "title": "NYSSMA Winter: Wind Ensemble, String Orchestra, and Treble Choir",
+      "when_where": "7:30 PM · Kodak Hall at Eastman Theatre",
+      "description": "New York State School Music Association winter ensembles perform.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-05",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "MUSIC",
+      "title": "NYSSMA Winter: Mixed Chorus, Symphonic Band, and Symphonic Orchestra",
+      "when_where": "10:00 AM · Kodak Hall at Eastman Theatre",
+      "description": "NYSSMA’s Sunday winter program.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-06",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "SPORTS",
+      "title": "Carnegie Mellon vs. Middlebury College",
+      "when_where": "12:00 PM · NEUTRAL · Louis Alexander Palestra",
+      "description": "Sunday’s first Rochester-hosted UAA Challenge game.",
+      "url": "https://uofrathletics.com/sports/2026/8/5/2026-uaa-challenge.aspx",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "MUSIC",
+      "title": "Going for Baroque",
+      "when_where": "1:30 PM and 3:00 PM · Memorial Art Gallery",
+      "description": "Eastman students perform on and around MAG’s Italian Baroque organ.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-06",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "SPORTS",
+      "title": "Men’s Basketball vs. SUNY Geneseo",
+      "when_where": "2:00 PM · HOME · Louis Alexander Palestra",
+      "description": "Rochester closes the UAA Challenge against Geneseo.",
+      "url": "https://uofrathletics.com/sports/2026/8/5/2026-uaa-challenge.aspx",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "THEATER / DANCE",
+      "title": "Guest Performance: Omanye Music & Dance Ensemble",
+      "when_where": "3:00–3:45 PM · Spurrier Hall, Spurrier Dance Studio",
+      "description": "A free guest performance presented by the Program of Dance and Movement.",
+      "url": "https://events.rochester.edu/event/guest-performance-omanye-music-dance-ensemble",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "MUSIC",
+      "title": "Faculty Artist Series: Phillip Ying, viola",
+      "when_where": "3:30 PM · Hatch Recital Hall · livestream available",
+      "description": "Eastman faculty violist Phillip Ying in recital.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-06",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "MUSIC",
+      "title": "Candlelight Concert and Compline with Schola Cantorum",
+      "when_where": "8:30 PM concert; 9:00 PM Compline · Christ Church",
+      "description": "A candlelight concert followed by the late-evening choral service.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-06",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "TALKS / LECTURES",
+      "title": "CS Seminar Series: Keren Zhou",
+      "when_where": "12:00–1:00 PM · Wegmans Hall 1400 · stream available",
+      "description": "A Department of Computer Science seminar.",
+      "url": "https://events.rochester.edu/event/cs-seminar-series-keren-zhou",
+      "status": null
+    },
+    {
+      "date": "2026-12-07",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Night to Write",
+      "when_where": "7:00–10:00 PM · Rush Rhees Library, Hawkins-Carlson Room",
+      "description": "A focused end-of-semester writing night.",
+      "url": "https://events.rochester.edu/event/night-to-write",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "MUSIC",
+      "title": "Chamber Singers, Concert Choir & Gospel Choir",
+      "when_where": "7:00–8:30 PM · Interfaith Chapel Sanctuary · stream available",
+      "description": "Arthur Satz Department of Music’s combined choral concert.",
+      "url": "https://www.sas.rochester.edu/mur/ensembles/concerts.html",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "MUSIC",
+      "title": "Eastman Jazz Orchestra",
+      "when_where": "7:30 PM · Kilbourn Hall · livestream available",
+      "description": "Eastman’s Jazz Orchestra performs.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-07",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "MUSIC",
+      "title": "Eastman Wind Orchestra and Wind Ensemble",
+      "when_where": "7:30 PM · Kodak Hall at Eastman Theatre · livestream available",
+      "description": "A combined wind program with guest oboist Trevor Mowry.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-07",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Learning in Action: Simon MS Student Stories",
+      "when_where": "12:00–1:00 PM · Online",
+      "description": "Current Simon students discuss applied learning in the MS programs.",
+      "url": "https://simon.rochester.edu/events",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "MUSIC",
+      "title": "Tuesday Pipes",
+      "when_where": "12:10 PM · Christ Church",
+      "description": "Eastman’s weekly organ series.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-08",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "ARTS",
+      "title": "Civic Canopy: The Living Infrastructure of Urban Trees",
+      "when_where": "12:15–1:30 PM · Miner Library, Bhagat Classroom",
+      "description": "Artist Andrea Anderson Gluckman explores urban trees as health, social, and civic infrastructure.",
+      "url": "https://events.rochester.edu/event/civic-canopy-the-living-infrastructure-of-urban-trees-2347",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "TALKS / LECTURES",
+      "title": "Opioid Overdose Prevention Training",
+      "when_where": "3:30–4:00 PM · Virtual",
+      "description": "A short University overdose-response training.",
+      "url": "https://events.rochester.edu/event/opioid-overdose-prevention-training",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "MUSIC",
+      "title": "Student Degree Recital: Gege Bi, organ",
+      "when_where": "7:00 PM · Christ Church",
+      "description": "A free Eastman student recital.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-08",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "MUSIC",
+      "title": "Aristo Sham: A Star Ascendant",
+      "when_where": "7:30 PM · Kilbourn Hall",
+      "description": "The 2025 Van Cliburn gold medalist performs Bach, Chopin, and Brahms.",
+      "url": "https://www.esm.rochester.edu/esm-event/eastman-presents-aristo-sham-a-star-ascendant/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "TALKS / LECTURES",
+      "title": "Pediatric Grand Rounds: Children, Toys, and Regulation, 1950–2025",
+      "when_where": "8:00–9:00 AM · Virtual",
+      "description": "A history of toy safety and regulation.",
+      "url": "https://events.rochester.edu/event/pediatric-grand-rounds-playing-with-safety-children-toys-and-regulation-1950-2025",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "TALKS / LECTURES",
+      "title": "Leadership Conversation with Melissa Sturge-Apple ’92",
+      "when_where": "12:00–1:00 PM · Virtual",
+      "description": "A University leadership conversation with the provost.",
+      "url": "https://events.rochester.edu/event/leadership-conversation-with-melissa-sturge-apple-92",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Your Journey to Simon: Student Voices from India",
+      "when_where": "12:00–12:45 PM · Online",
+      "description": "Simon MBA and MS students discuss their path to Rochester.",
+      "url": "https://simon.rochester.edu/events",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "TALKS / LECTURES",
+      "title": "Rochester Business & Policy Seminar: Rebecca Diamond",
+      "when_where": "Official Simon listing says “all day” · Online",
+      "description": "Harvard economist Rebecca Diamond discusses research on housing, cities, labor markets, and inequality; Simon does not expose a precise time.",
+      "url": "https://simon.rochester.edu/business-policy",
+      "status": null
+    },
+    {
+      "date": "2026-12-09",
+      "category": "ARTS",
+      "title": "myHub Creative Arts Wellness",
+      "when_where": "3:00–4:00 PM · Miner Library, Bhagat Classroom",
+      "description": "A creative-arts wellness break for the University community.",
+      "url": "https://events.rochester.edu/event/myhub-creative-arts-wellness",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "MUSIC",
+      "title": "Student Degree Recital: Tianmin Zhong, piano",
+      "when_where": "6:30 PM · Hatch Recital Hall · livestream available",
+      "description": "A free Eastman degree recital.",
+      "url": "https://www.esm.rochester.edu/esm-event/student-degree-recital-tianmin-zhong-piano-2/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "MUSIC",
+      "title": "Student Degree Recital: Arianna Potluri, voice",
+      "when_where": "8:30 PM · Hatch Recital Hall · livestream available",
+      "description": "A free Eastman degree recital.",
+      "url": "https://www.esm.rochester.edu/esm-event/student-degree-recital-arianna-potluri-voice-2/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ARTS",
+      "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
+      "when_where": "11:00 AM–8:00 PM · Memorial Art Gallery",
+      "description": "Two moving-image installations; included with museum admission.",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Simon Admissions Open Office Hours",
+      "when_where": "11:00 AM–12:00 PM · Online",
+      "description": "Drop-in admissions questions for prospective Simon students.",
+      "url": "https://simon.rochester.edu/events",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "TALKS / LECTURES",
+      "title": "HHBe Grand Rounds: Polygenic Scores Will Never Be Portable",
+      "when_where": "12:00–1:00 PM · SMD Large Auditorium 2-6424",
+      "description": "A Health Humanities and Bioethics talk on cross-population limits of polygenic scores.",
+      "url": "https://events.rochester.edu/event/hhbe-grand-rounds-polygenic-scores-will-never-be-portable",
+      "status": null
+    },
+    {
+      "date": "2026-12-10",
+      "category": "TALKS / LECTURES",
+      "title": "Inside the Simon DBA with Narayana Kocherlakota",
+      "when_where": "12:00–12:30 PM · Online",
+      "description": "Simon’s faculty director explains the DBA program and its research focus.",
+      "url": "https://platform.simon.rochester.edu/events/inside-simon-dba-conversation-faculty-director-narayana-kocherlakota",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "MUSIC",
+      "title": "Eastman @ Washington Square: Holiday Sing",
+      "when_where": "12:15 PM · First Universalist Church of Rochester",
+      "description": "The New Horizons Chorus performs songs of holiday cheer; no ticket required.",
+      "url": "https://www.esm.rochester.edu/esm-event/eastman-washington-square-holiday-sing/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "MUSIC",
+      "title": "SMH Interfaith Chapel: Guitar Music with Ken Luk",
+      "when_where": "1:00–2:00 PM · Strong Memorial Hospital Interfaith Chapel",
+      "description": "Eastman alumnus Ken Luk shares classical and folk guitar music.",
+      "url": "https://www.esm.rochester.edu/events-calendar/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "MUSIC",
+      "title": "Arthur Satz Brass Choir Holiday Show",
+      "when_where": "4:00 PM · Munnerlyn Atrium, Goergen Hall",
+      "description": "The River Campus Brass Choir’s holiday performance.",
+      "url": "https://www.sas.rochester.edu/mur/ensembles/concerts.html",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "TALKS / LECTURES",
+      "title": "Seeds for Collaboration",
+      "when_where": "4:30–6:00 PM · SMD G-9576, LeChase Assembly Room",
+      "description": "A networking program for developing cross-campus research collaborations.",
+      "url": "https://events.rochester.edu/event/seeds-for-collaboration",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ARTS",
+      "title": "Fall 2026 Writer’s Lounge",
+      "when_where": "5:00–7:00 PM · Humanities Center Lounge, Rush Rhees Library",
+      "description": "A community gathering for campus writers.",
+      "url": "https://events.rochester.edu/event/fall-2026-writers-lounge",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ARTS",
+      "title": "A Unique DeTOUR of Art",
+      "when_where": "6:00–7:00 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "A themed guided tour; $25, or $20 for MAG members.",
+      "url": "https://events.rochester.edu/event/a-unique-detour-of-art",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "MUSIC",
+      "title": "Student Recital: Irene Huang, piano",
+      "when_where": "6:30 PM · Howard Hanson Hall",
+      "description": "An Eastman student recital; tickets are not required.",
+      "url": "https://www.esm.rochester.edu/esm-event/student-non-degree-recital-irene-huang-piano/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "ARTS",
+      "title": "MAG Highlights Tour",
+      "when_where": "6:45–7:45 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "A docent-led tour included with museum admission.",
+      "url": "https://mag.rochester.edu/event/mag-highlights-tour/2026-12-10/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "THEATER / DANCE",
+      "title": "Eastman Opera Theatre: Songs for a New World",
+      "when_where": "7:30–9:00 PM · Sloan Performing Arts Center A804",
+      "description": "Jason Robert Brown’s song cycle about life, love, and pivotal choices.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-10",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "MUSIC",
+      "title": "Musica Nova with Irvine Arditti",
+      "when_where": "7:30 PM · Kilbourn Hall",
+      "description": "Brad Lubman conducts contemporary works with guest violinist Irvine Arditti and composer Hilda Paredes.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-10",
+      "status": "FREE"
+    }
+  ],
+  "source_health": {
+    "localist_api": "unavailable; HTML day and upcoming pages used",
+    "ccc_mobile": "unavailable; public Late Night verified",
+    "eastman": "verified",
+    "athletics": "verified; live coverage used for swimming time correction",
+    "mag": "verified",
+    "named_departments": "verified where publicly accessible"
+  }
+}

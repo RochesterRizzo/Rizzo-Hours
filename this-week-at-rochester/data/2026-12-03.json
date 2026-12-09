@@ -3,7 +3,7 @@
   "week_end": "2026-12-10",
   "timezone": "America/New_York",
   "generated": "2026-12-03",
-  "event_count": 69,
+  "event_count": 70,
   "events": [
     {
       "date": "2026-12-03",
@@ -592,6 +592,17 @@
     },
     {
       "date": "2026-12-10",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Finance & Economics Networking Night",
+      "when_where": "6:00–7:00 PM · Welles-Brown",
+      "description": "Explore diverse career paths, connect with upperclassmen, and gain firsthand insights into landing competitive internships.",
+      "url": "https://scanned.page/8zsQC7",
+      "status": null,
+      "flyer": "../../poster-files/fec-networking-night-2026-12-10.webp",
+      "source": "Organizer flyer supplied December 9, 2026; registration URL decoded from its QR code."
+    },
+    {
+      "date": "2026-12-10",
       "category": "MUSIC",
       "title": "Student Recital: Irene Huang, piano",
       "when_where": "6:30 PM · Howard Hanson Hall",
@@ -634,5 +645,6 @@
     "athletics": "verified; live coverage used for swimming time correction",
     "mag": "verified",
     "named_departments": "verified where publicly accessible"
-  }
+  },
+  "updated": "2026-12-09"
 }

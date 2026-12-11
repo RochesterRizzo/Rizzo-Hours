@@ -8,10 +8,10 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:#e9edf2;color:#111}
 .page{max-width:1180px;margin:auto;background:#fff;min-height:100vh;box-shadow:0 0 24px #0002}
-header{background:var(--n);color:#fff;padding:22px;text-align:center}
+header,.office-banner{background:var(--n);color:#fff;padding:22px;text-align:center}
 header h1{margin:0;font-size:clamp(1.6rem,3.2vw,2.4rem)}
-header p{margin:10px 0 0}
-header a{color:#fff}
+header p,.office-banner p{margin:10px 0 0}
+header a,.office-banner a{color:#fff}
 .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:16px 22px;background:#f4f6f8;border-bottom:1px solid var(--l)}
 .q{border:1px solid var(--l);border-radius:10px;padding:12px;background:#fff}
 .q h2{font-size:.86rem;text-transform:uppercase;color:#555;margin:0 0 8px}
@@ -139,11 +139,37 @@ footer{padding:18px 22px;background:#b5a4cc;display:grid;grid-template-columns:1
 <header>
 <h1>Pr. Rizzo’s Office Hours &amp; Student Information</h1>
 <p>Fall 2026. <span style="color:#ffd166;font-weight:700">Week of December 14–20, 2026.</span> Check daily at <a href="http://tiny.cc/RizzoHours">tiny.cc/RizzoHours</a>. Text any time.</p>
+</header>
+
+<!-- Permanent homepage layout rule: keep the office-hours and contact quick cards immediately below the site title/date, before announcements, notices, schedules, and event features. Place a special event above these cards only when Professor Rizzo explicitly requests that promotion. Restore this default after any such promotion. -->
+<div class="quick">
+<div class="q">
+<h2>Monday Office Hours</h2>
+<p><strong>Mon Dec. 14 · 11:30 AM–12:45 PM</strong><br>In my office, Harkness 236<br><strong>Final Oyster Club Monday!</strong><br><a href="whats-on-tap.html"><strong>What’s on Tap? →</strong></a></p>
+</div>
+<div class="q">
+<h2>Tuesday Office Hours</h2>
+<p><strong>Tue Dec. 15</strong><br>N/A, see you in Spring</p>
+</div>
+<div class="q">
+<h2>Wednesday Office Hours</h2>
+<p><strong>Wed Dec. 16</strong><br>N/A, see you in Spring</p>
+</div>
+<div class="q">
+<h2>Contact</h2>
+<p>
+<strong>Call/Text:</strong> 585-478-2677<br>
+<strong>Email:</strong> <a href="mailto:rizzo.liberty@gmail.com">rizzo.liberty@gmail.com</a>
+</p>
+</div>
+</div>
+
+<div class="office-banner">
 <h2 style="color:#ffd166;font-size:clamp(1.5rem,3vw,2.1rem);margin:18px 0 6px">Final Oyster Club Monday!</h2>
 <p><strong>Monday, December 14 · 11:30 AM–12:45 PM · Harkness 236</strong></p>
 <p>Perhaps some <a href="https://www.britannica.com/art/flyting">Flyting</a>? Almost surely some Focaccia. Bring your best.</p>
 <p><small>A classic example: <a href="https://blog.oup.com/2016/12/forgotten-poems-scotland/"><em>The Flyting of Dunbar and Kennedie</em></a> (c. 1500), a Scottish poetic battle of insults.</small></p>
-</header>
+</div>
 
 <section class="event-highlight" id="finance-economics-networking-night" aria-labelledby="networking-night-title">
   <div>
@@ -178,27 +204,6 @@ footer{padding:18px 22px;background:#b5a4cc;display:grid;grid-template-columns:1
 </section>
 
 
-<div class="quick">
-<div class="q">
-<h2>Monday Office Hours</h2>
-<p><strong>Mon Dec. 14 · 11:30 AM–12:45 PM</strong><br>In my office, Harkness 236<br><strong>Final Oyster Club Monday!</strong><br><a href="whats-on-tap.html"><strong>What’s on Tap? →</strong></a></p>
-</div>
-<div class="q">
-<h2>Tuesday Office Hours</h2>
-<p><strong>Tue Dec. 15</strong><br>N/A, see you in Spring</p>
-</div>
-<div class="q">
-<h2>Wednesday Office Hours</h2>
-<p><strong>Wed Dec. 16</strong><br>N/A, see you in Spring</p>
-</div>
-<div class="q">
-<h2>Contact</h2>
-<p>
-<strong>Call/Text:</strong> 585-478-2677<br>
-<strong>Email:</strong> <a href="mailto:rizzo.liberty@gmail.com">rizzo.liberty@gmail.com</a>
-</p>
-</div>
-</div>
 <main>
 
 <div class="coming-event" id="bird-friendly-spaces-preview">

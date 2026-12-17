@@ -1,0 +1,486 @@
+{
+  "week_start": "2026-12-17",
+  "week_end": "2026-12-24",
+  "timezone": "America/New_York",
+  "generated": "2026-12-17",
+  "event_count": 51,
+  "staff_picks": [
+    "Eastman @ Washington Square: Winter Grooves",
+    "Jewels of Ancient Nubia in the Museum of Fine Arts, Boston",
+    "Third Thursday: Musical Reflections on MAG’s Medieval Collection",
+    "ECMS Winterfest: All In Brass Band",
+    "Social Humanities & Digital Detox",
+    "Joywave: The First Century",
+    "SMH Interfaith Chapel: Light Jazz with Bob Pizzutiello"
+  ],
+  "events": [
+    {
+      "date": "2026-12-17",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Toastmasters: Daybreakers Club",
+      "when_where": "7:30–9:00 AM · SMD 1.9555, Louise Slaughter Conference Room",
+      "description": "Early-morning public-speaking practice.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Whole Blood Program Screening",
+      "when_where": "8:00 AM–2:30 PM · Strong Memorial Hospital 1.1345H",
+      "description": "A University blood-program screening session.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ARTS",
+      "title": "Independent Ceramics",
+      "when_where": "9:30 AM–12:30 PM · Memorial Art Gallery Creative Workshop",
+      "description": "Intermediate adult ceramics class; $40.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ARTS",
+      "title": "From Classroom to Clinic: The Student Experience at 100",
+      "when_where": "10:00 AM · Edward G. Miner Library",
+      "description": "Exhibition marking a century of medical education at Rochester.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Graduate Writing Project December Days Writing Retreat",
+      "when_where": "10:00 AM–4:00 PM · Rush Rhees Library G121",
+      "description": "Focused writing, goal-setting, and accountability for graduate students.",
+      "url": "https://events.rochester.edu/event/graduate-writing-project-december-days-writing-retreat",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ARTS",
+      "title": "MAG Exhibitions: Recent Acquisitions, Cao Fei, and Hugo McCloud",
+      "when_where": "11:00 AM–8:00 PM · Memorial Art Gallery",
+      "description": "Three current exhibitions during Thursday gallery hours.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "TALKS / LECTURES",
+      "title": "EnLIGHT Seminar Series",
+      "when_where": "11:00 AM–12:00 PM · Strong Memorial Hospital 4.8820",
+      "description": "Environmental health sciences seminar; the public summary does not name the speaker.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "TALKS / LECTURES",
+      "title": "Budgeting and Hiring Process",
+      "when_where": "12:00–1:00 PM · Strong Memorial Hospital, Natapow Conference Room 1-9545",
+      "description": "Clinical and Translational Science Institute session on budgeting and hiring.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Data Science and Data Science Genomics MS Information Session",
+      "when_where": "12:00–1:00 PM · Virtual",
+      "description": "Goergen Institute graduate-program information session.",
+      "url": "https://careereducation.rochester.edu/events/",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "TALKS / LECTURES",
+      "title": "Well-U Live: Lightening Up Leftovers This Holiday Season",
+      "when_where": "12:00–1:00 PM · Virtual",
+      "description": "A Well-U seminar on safer, lighter holiday leftovers.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "MUSIC",
+      "title": "Eastman @ Washington Square: Winter Grooves",
+      "when_where": "12:15 PM · First Universalist Church of Rochester",
+      "description": "Bob Sneider and Company give holiday classics a swinging treatment.",
+      "url": "https://www.esm.rochester.edu/esm-event/eastman-washington-square-winter-grooves/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Nail Painting Party Study Break",
+      "when_where": "12:30–2:30 PM · Private CampusGroups location",
+      "description": "Food, nail painting, and queer community; open to specified members only.",
+      "url": "https://ccc.rochester.edu/bic/rsvp_boot?id=1965405",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "MUSIC",
+      "title": "SMH Interfaith Chapel: Solarium Vocal Ensemble",
+      "when_where": "1:00–2:00 PM · Strong Memorial Hospital Interfaith Chapel",
+      "description": "Live choral music in the hospital chapel.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Successful Meetings: From Preparation to Follow-Up",
+      "when_where": "1:00–3:00 PM · Virtual",
+      "description": "University staff training on planning and following through on meetings.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Basic Life Support Provider CPR Course",
+      "when_where": "5:00–9:00 PM · URMC Center for Experiential Learning",
+      "description": "A BLS provider certification course.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "TALKS / LECTURES",
+      "title": "Jewels of Ancient Nubia in the Museum of Fine Arts, Boston",
+      "when_where": "5:30–6:30 PM · Memorial Art Gallery Auditorium",
+      "description": "Denise Doxey discusses jewelry and adornment from ancient Nubia.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ARTS",
+      "title": "Painted Scenes of Woolen Warmth DeTOUR",
+      "when_where": "6:00–7:00 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "A themed gallery DeTOUR; $25, or $20 for MAG members.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Vinyasa Flow with Jesse",
+      "when_where": "6:00–7:00 PM · Goergen Athletic Center, Leibner-Cooper Room",
+      "description": "Student Life vinyasa class.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/17",
+      "status": null
+    },
+    {
+      "date": "2026-12-17",
+      "category": "ARTS",
+      "title": "MAG Highlights Tour",
+      "when_where": "6:45–7:45 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "A docent-led collection tour included with museum admission.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-17",
+      "category": "MUSIC",
+      "title": "Third Thursday: Musical Reflections on MAG’s Medieval Collection",
+      "when_where": "7:00–8:00 PM · Memorial Art Gallery Fountain Court",
+      "description": "The Theotokos Ensemble and Doug Balliet perform on the Italian Baroque organ; free with UR ID.",
+      "url": "https://www.esm.rochester.edu/esm-event/third-thursday-concert-dec26/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Orthopaedic Health Screens for Strong Memorial Hospital Employees",
+      "when_where": "8:00 AM–12:00 PM · Strong Memorial Hospital, Consult Room 4-2702-C",
+      "description": "Free employee orthopaedic health screening.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/18",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ARTS",
+      "title": "From Classroom to Clinic: The Student Experience at 100",
+      "when_where": "10:00 AM · Edward G. Miner Library",
+      "description": "Exhibition marking a century of medical education at Rochester.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/18",
+      "status": null
+    },
+    {
+      "date": "2026-12-18",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Graduate Writing Project December Days Writing Retreat",
+      "when_where": "10:00 AM–4:00 PM · Rush Rhees Library G121",
+      "description": "Second day of the graduate writing retreat.",
+      "url": "https://events.rochester.edu/event/graduate-writing-project-december-days-writing-retreat",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Red Cross Blood Drive: Strong Donor Room",
+      "when_where": "10:00 AM–3:00 PM · Strong Memorial Hospital 1-1350",
+      "description": "Red Cross blood drive in the Strong donor room.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/18",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "TALKS / LECTURES",
+      "title": "Wilmot Shared Resources: Cancer Center Core Directors Seminar",
+      "when_where": "10:00–11:00 AM · SMD Upper Auditorium 3-7619",
+      "description": "Wilmot Cancer Center shared-resources seminar.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/18",
+      "status": null
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ARTS",
+      "title": "MAG Exhibitions: Recent Acquisitions, Cao Fei, and Hugo McCloud",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "Three current exhibitions during Friday gallery hours.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Flow & Restore with Krista",
+      "when_where": "11:00 AM–12:00 PM · Goergen Athletic Center, Leibner-Cooper Room",
+      "description": "Student Life movement and restoration class.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/18",
+      "status": null
+    },
+    {
+      "date": "2026-12-18",
+      "category": "ARTS",
+      "title": "MAG Highlights Tour",
+      "when_where": "11:15 AM–12:15 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "A docent-led collection tour included with museum admission.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "SMH Employee COVID & Flu Vaccine by Appointment",
+      "when_where": "12:00–4:00 PM · Strong Memorial Hospital G-6037K",
+      "description": "Employee vaccine clinic by appointment.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/18",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Virtual Information Session: MS & Doctoral Programs",
+      "when_where": "12:00–1:00 PM · Virtual",
+      "description": "Graduate-program information session.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/18",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "MUSIC",
+      "title": "Student Lecture Recital: Ryan Chan, organ",
+      "when_where": "1:00 PM · Third Presbyterian Church",
+      "description": "Free Eastman student lecture recital.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-18",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "School of Nursing & Health Sciences Pinning Ceremony",
+      "when_where": "4:00–5:00 PM · Bloch Alumni and Advancement Center Auditorium",
+      "description": "Pinning ceremony for December 2026 pre-licensure graduates.",
+      "url": "https://events.rochester.edu/event/school-of-nursing-health-sciences-pinning-ceremony",
+      "status": null
+    },
+    {
+      "date": "2026-12-18",
+      "category": "MUSIC",
+      "title": "ECMS Winterfest: All In Brass Band",
+      "when_where": "6:30 PM · Kilbourn Hall · livestream available",
+      "description": "Eastman Community Music School Winterfest performance.",
+      "url": "https://www.esm.rochester.edu/esm-event/ecms-winterfest-all-in-brass-band/",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "MUSIC",
+      "title": "RPO: Jeff Tyzik’s Gala Holiday Pops!",
+      "when_where": "7:30 PM · Kodak Hall at Eastman Theatre",
+      "description": "Rochester Philharmonic Orchestra holiday program listed by Eastman.",
+      "url": "https://www.esm.rochester.edu/events/?_esm_events_date_range=2026-12-18",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Movement Lab",
+      "when_where": "10:30–11:30 AM · Goergen Athletic Center, Leibner-Cooper Room",
+      "description": "Student Life movement session.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/19",
+      "status": null
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ARTS",
+      "title": "MAG Exhibitions: Recent Acquisitions, Cao Fei, and Hugo McCloud",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "Three current exhibitions during Saturday gallery hours.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "ARTS",
+      "title": "Curator’s Tour of Hugo McCloud: to everything there is a season",
+      "when_where": "2:00–3:00 PM · Memorial Art Gallery; meet at Admissions",
+      "description": "Curator-led exhibition tour; the organizer marks it sold out.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "SOLD OUT"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "TALKS / LECTURES",
+      "title": "Social Humanities & Digital Detox",
+      "when_where": "2:00–5:00 PM · Rush Rhees Library, Welles-Brown Room and Humanities Center",
+      "description": "Silent reading salons, screen-free gatherings, and communal solitude in modern cultural spaces.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/19",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Gentle Yoga",
+      "when_where": "10:30–11:30 AM · Goergen Athletic Center, Leibner-Cooper Room",
+      "description": "Student Life gentle-yoga session.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/20",
+      "status": null
+    },
+    {
+      "date": "2026-12-20",
+      "category": "ARTS",
+      "title": "MAG Exhibitions: Recent Acquisitions, Cao Fei, and Hugo McCloud",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "Three current exhibitions during Sunday gallery hours.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "ARTS",
+      "title": "Joywave: The First Century",
+      "when_where": "12:00–1:30 PM · Memorial Art Gallery Auditorium",
+      "description": "Live podcast and Q&A with Rochester band Joywave; proceeds support Foodlink.",
+      "url": "https://events.rochester.edu/event/joywave-the-first-century",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Orthopaedic Health Screens for Strong Memorial Hospital Employees",
+      "when_where": "1:30–3:30 PM · Strong Memorial Hospital, Consult Room 4-2702-C",
+      "description": "Free employee orthopaedic health screening.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/21",
+      "status": "FREE"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Whole Blood Program Screening",
+      "when_where": "8:00 AM–2:30 PM · Strong Memorial Hospital 1.1345H",
+      "description": "A University blood-program screening session.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/22",
+      "status": null
+    },
+    {
+      "date": "2026-12-22",
+      "category": "ARTS",
+      "title": "From Classroom to Clinic: The Student Experience at 100",
+      "when_where": "10:00 AM · Edward G. Miner Library",
+      "description": "Exhibition marking a century of medical education at Rochester.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/22",
+      "status": null
+    },
+    {
+      "date": "2026-12-23",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "UR Medicine Mobile Mammography Breast Cancer Screening Event",
+      "when_where": "9:00 AM–3:00 PM · Caledonia Medical Center",
+      "description": "Mobile mammography screening event.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/23",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "ARTS",
+      "title": "From Classroom to Clinic: The Student Experience at 100",
+      "when_where": "10:00 AM · Edward G. Miner Library",
+      "description": "Exhibition marking a century of medical education at Rochester.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/23",
+      "status": null
+    },
+    {
+      "date": "2026-12-23",
+      "category": "ARTS",
+      "title": "MAG Exhibitions: Recent Acquisitions, Cao Fei, and Hugo McCloud",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "Three current exhibitions during Wednesday gallery hours.",
+      "url": "https://mag.rochester.edu/programs/list/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Red Cross Blood Drive: Strong West",
+      "when_where": "8:00 AM–12:00 PM · Strong West",
+      "description": "Christmas Eve Red Cross blood drive.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/24",
+      "status": "RSVP REQUIRED"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Whole Blood Program Screening",
+      "when_where": "8:00 AM–2:30 PM · Strong Memorial Hospital 1.1345H",
+      "description": "A University blood-program screening session.",
+      "url": "https://events.rochester.edu/calendar/day/2026/12/24",
+      "status": null
+    },
+    {
+      "date": "2026-12-24",
+      "category": "ARTS",
+      "title": "MAG Exhibitions: Recent Acquisitions, Cao Fei, and Hugo McCloud",
+      "when_where": "11:00 AM–3:00 PM · Memorial Art Gallery",
+      "description": "Three current exhibitions; MAG’s direct holiday-hours page confirms the 3:00 PM Christmas Eve closing.",
+      "url": "https://mag.rochester.edu/visit/",
+      "status": "TICKETED"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "MUSIC",
+      "title": "SMH Interfaith Chapel: Light Jazz with Bob Pizzutiello",
+      "when_where": "1:00–2:00 PM · Strong Memorial Hospital Interfaith Chapel near the orange elevators",
+      "description": "Bob Pizzutiello shares relaxing jazz on Chapman Stick.",
+      "url": "https://events.rochester.edu/event/smh-interfaith-chapel-light-jazz-music-with-bob-pizzutiello-5111",
+      "status": "FREE"
+    }
+  ],
+  "source_health": [
+    "Central calendar: the public Localist JSON endpoint was not retrievable through the available client, so complete API pagination could not be independently confirmed. Current day pages and multiple paginated upcoming-calendar pages were used instead; this is not treated as proof of completeness.",
+    "CCC/CampusGroups: the broad public mobile feed was not retrievable. One direct public student-organization listing was verified, but its location is hidden behind sign-in; Wilson Commons/Late Night exposed no additional public in-window listing. Student-organization coverage may therefore be incomplete.",
+    "Athletics: the composite calendar service was not retrievable. Current official 2026–27 schedules and end-of-semester recaps show no varsity contests from December 17 through December 24; this is reported as a published-schedule finding, not as proof that an unposted event cannot exist.",
+    "Eastman: the current official calendar confirms public events on December 17–18 and exposed no later listing through December 24. Arthur Satz Music’s posted fall schedule ended December 13.",
+    "MAG Christmas Eve discrepancy: central-calendar exhibition instances showed 8:00 PM for two exhibitions on December 24, but MAG’s direct holiday-hours page says the building and museum close at 3:00 PM on Christmas Eve. The direct organizer’s 3:00 PM close is used.",
+    "Named sources checked: Economics and Wallis, Simon, Humanities Center, Goergen Institute, River Campus Libraries, International Theatre, Dance and Movement, Sloan, MAG, Eastman, Arthur Satz Music, Wilson Commons/Late Night, and official athletics schedules. GIDS and Humanities/Library listings in the window are included; no additional separately confirmed public event was found on the other named department calendars.",
+    "International Theatre’s December One-Act Festival ended December 13; Meliora Weekend is not applicable to this holiday-week window."
+  ]
+}

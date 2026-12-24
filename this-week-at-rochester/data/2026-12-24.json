@@ -1,0 +1,460 @@
+{
+  "week_start": "2026-12-24",
+  "week_end": "2026-12-31",
+  "timezone": "America/New_York",
+  "generated": "2026-12-24",
+  "event_count": 34,
+  "staff_picks": [
+    "Christmas Eve jazz with Bob Pizzutiello",
+    "Mindful MAGiC: Sonic Yoga",
+    "Meet the Artist: Hugo McCloud",
+    "Going for Baroque · early performance",
+    "Bills Day: Rochester Americans vs. Syracuse Crunch",
+    "Compline with Schola Cantorum",
+    "Singing bowls meditation with Sean Mulligan"
+  ],
+  "events": [
+    {
+      "date": "2026-12-24",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Red Cross Blood Drive: Strong West",
+      "when_where": "8:00 AM–noon · Strong West",
+      "description": "Christmas Eve blood drive listed on the University calendar.",
+      "url": "https://events.rochester.edu/calendar/upcoming/11",
+      "status": [],
+      "pick": false,
+      "id": "24-red-cross-blood-drive-strong-west"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Whole Blood Program Screening",
+      "when_where": "8:00 AM–2:30 PM · Strong Memorial Hospital, 1.1345H",
+      "description": "Strong’s donor room is seeking type O donors for its trauma blood program; schedule a screening with the donor room.",
+      "url": "https://events.rochester.edu/event/whole-blood-program-screening-5300",
+      "status": [
+        "RSVP REQUIRED"
+      ],
+      "pick": false,
+      "id": "24-whole-blood-program-screening"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "ARTS",
+      "title": "Recent Acquisitions: 2020–Present, Part I",
+      "when_where": "11:00 AM–3:00 PM · Memorial Art Gallery",
+      "description": "A selection of works added to the museum’s collection since 2020.",
+      "url": "https://mag.rochester.edu/exhibitions/recent-acquisitions-part-1/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "24-recent-acquisitions-2020-present-part-i"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "ARTS",
+      "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
+      "when_where": "11:00 AM–3:00 PM · Memorial Art Gallery",
+      "description": "Two moving-image installations by the contemporary Chinese artist.",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "24-cao-fei-duotopia-vol-1-and-vol-2"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "ARTS",
+      "title": "Hugo McCloud: to everything there is a season",
+      "when_where": "11:00 AM–3:00 PM · Memorial Art Gallery, Docent Gallery",
+      "description": "Works made with materials including reclaimed plastic, tar paper and foil.",
+      "url": "https://mag.rochester.edu/exhibitions/hugo-mccloud/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "24-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "MUSIC",
+      "title": "Christmas Eve jazz with Bob Pizzutiello",
+      "when_where": "1:00–2:00 PM · Strong Memorial Hospital Interfaith Chapel, near the orange elevators",
+      "description": "Drop in for mellow jazz on the Chapman Stick; open to visitors.",
+      "url": "https://events.rochester.edu/event/smh-interfaith-chapel-light-jazz-music-with-bob-pizzutiello-5111",
+      "status": [],
+      "pick": true,
+      "id": "24-christmas-eve-jazz-with-bob-pizzutiello"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Orthopaedic Health Screens for Strong Memorial Hospital Employees",
+      "when_where": "8:00 AM–noon · Strong Memorial Hospital, consult room 4-2702-C",
+      "description": "Employee-only screening. Confirm holiday availability and room through the organizer’s sign-up before going.",
+      "url": "https://events.rochester.edu/event/orthopaedic-health-screens-9792",
+      "status": [
+        "FREE"
+      ],
+      "pick": false,
+      "id": "25-orthopaedic-health-screens-for-strong-memorial-hospital-employees"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ARTS",
+      "title": "Mindful MAGiC: Sonic Yoga",
+      "when_where": "9:15–10:45 AM · Memorial Art Gallery, Fountain Court",
+      "description": "Gentle yoga and a live sound bath. $35, or $30 for members; includes museum admission.",
+      "url": "https://mag.rochester.edu/event/mindful-magic-sonic-yoga-dec26/",
+      "status": [
+        "TICKETED"
+      ],
+      "pick": true,
+      "id": "26-mindful-magic-sonic-yoga"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ARTS",
+      "title": "Recent Acquisitions: 2020–Present, Part I",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "A selection of works added to the museum’s collection since 2020.",
+      "url": "https://mag.rochester.edu/exhibitions/recent-acquisitions-part-1/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "26-recent-acquisitions-2020-present-part-i"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ARTS",
+      "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "Two moving-image installations by the contemporary Chinese artist.",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "26-cao-fei-duotopia-vol-1-and-vol-2"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ARTS",
+      "title": "Hugo McCloud: to everything there is a season",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Docent Gallery",
+      "description": "Works made with materials including reclaimed plastic, tar paper and foil.",
+      "url": "https://mag.rochester.edu/exhibitions/hugo-mccloud/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "26-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ARTS",
+      "title": "Meet the Artist: Hugo McCloud",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Auditorium",
+      "description": "Drop in during museum hours for a recorded conversation with the artist; no separate reservation.",
+      "url": "https://mag.rochester.edu/event/special-screening-of-meet-the-artist-hugo-mccloud-dec26/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": true,
+      "id": "26-meet-the-artist-hugo-mccloud"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ARTS",
+      "title": "Recent Acquisitions: 2020–Present, Part I",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "A selection of works added to the museum’s collection since 2020.",
+      "url": "https://mag.rochester.edu/exhibitions/recent-acquisitions-part-1/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "27-recent-acquisitions-2020-present-part-i"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ARTS",
+      "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "Two moving-image installations by the contemporary Chinese artist.",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "27-cao-fei-duotopia-vol-1-and-vol-2"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ARTS",
+      "title": "Hugo McCloud: to everything there is a season",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Docent Gallery",
+      "description": "Works made with materials including reclaimed plastic, tar paper and foil.",
+      "url": "https://mag.rochester.edu/exhibitions/hugo-mccloud/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "27-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ARTS",
+      "title": "Meet the Artist: Hugo McCloud",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Auditorium",
+      "description": "Drop in during museum hours for a recorded conversation with the artist; no separate reservation.",
+      "url": "https://mag.rochester.edu/event/special-screening-of-meet-the-artist-hugo-mccloud-dec26/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "27-meet-the-artist-hugo-mccloud"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ARTS",
+      "title": "MAG Highlights Tour",
+      "when_where": "12:30–1:30 PM · Memorial Art Gallery, meet at Admissions",
+      "description": "Drop-in docent tour of the permanent collection.",
+      "url": "https://mag.rochester.edu/event/mag-highlights-tour-3/2026-12-27/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "27-mag-highlights-tour"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "MUSIC",
+      "title": "Going for Baroque · early performance",
+      "when_where": "1:30–1:55 PM · Memorial Art Gallery, Fountain Court",
+      "description": "Hear the museum’s Italian Baroque organ in a short Eastman performance; no separate ticket.",
+      "url": "https://mag.rochester.edu/event/going-for-baroque/2026-12-27/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": true,
+      "id": "27-going-for-baroque-early-performance"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "MUSIC",
+      "title": "Going for Baroque · late performance",
+      "when_where": "3:00–3:25 PM · Memorial Art Gallery, Fountain Court",
+      "description": "Second performance of the afternoon; no separate ticket.",
+      "url": "https://mag.rochester.edu/event/going-for-baroque-2/2026-12-27/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "27-going-for-baroque-late-performance"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "SPORTS",
+      "title": "Bills Day: Rochester Americans vs. Syracuse Crunch",
+      "when_where": "3:05 PM puck drop · HOME (Amerks) · Blue Cross Arena",
+      "description": "Golisano Children’s Hospital presents Bills Day at this AHL game. This is not a UR varsity contest.",
+      "url": "https://www.amerks.com/schedule/promotional-nights",
+      "status": [
+        "TICKETED"
+      ],
+      "pick": true,
+      "id": "27-bills-day-rochester-americans-vs-syracuse-crunch"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "MUSIC",
+      "title": "Compline with Schola Cantorum",
+      "when_where": "9:00 PM · Christ Church",
+      "description": "An unaccompanied choral service listed by Eastman.",
+      "url": "https://www.esm.rochester.edu/esm-event/compline-with-schola-cantorum-20/",
+      "status": [
+        "FREE"
+      ],
+      "pick": true,
+      "id": "27-compline-with-schola-cantorum"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Whole Blood Program Screening",
+      "when_where": "8:00 AM–2:30 PM · Strong Memorial Hospital, 1.1345H",
+      "description": "Strong’s donor room is seeking type O donors for its trauma blood program; schedule a screening with the donor room.",
+      "url": "https://events.rochester.edu/event/whole-blood-program-screening-5300",
+      "status": [
+        "RSVP REQUIRED"
+      ],
+      "pick": false,
+      "id": "28-whole-blood-program-screening"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "PETS therapy dog visit for staff",
+      "when_where": "11:30 AM–1:00 PM · Edward G. Miner Library, Gallery 1-6220",
+      "description": "Friends of Strong brings therapy dogs to the library for a staff-only visit.",
+      "url": "https://events.rochester.edu/event/pet_therapy_visits_for_staff_fourth-floor_play_deck_549",
+      "status": [],
+      "pick": false,
+      "id": "28-pets-therapy-dog-visit-for-staff"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Orthopaedic Health Screens for Strong Memorial Hospital Employees",
+      "when_where": "1:30–3:30 PM · Strong Memorial Hospital, consult room 4-2702-C",
+      "description": "Employee-only screening. Confirm holiday availability and room through the organizer’s sign-up before going.",
+      "url": "https://events.rochester.edu/event/orthopaedic-health-screens-9792",
+      "status": [
+        "FREE"
+      ],
+      "pick": false,
+      "id": "28-orthopaedic-health-screens-for-strong-memorial-hospital-employees"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Whole Blood Program Screening",
+      "when_where": "8:00 AM–2:30 PM · Strong Memorial Hospital, 1.1345H",
+      "description": "Strong’s donor room is seeking type O donors for its trauma blood program; schedule a screening with the donor room.",
+      "url": "https://events.rochester.edu/event/whole-blood-program-screening-5300",
+      "status": [
+        "RSVP REQUIRED"
+      ],
+      "pick": false,
+      "id": "30-whole-blood-program-screening"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Car Seat Check",
+      "when_where": "10:00 AM–2:00 PM · Golisano Children’s Hospital, upper loop, 150 Crittenden Blvd.",
+      "description": "Certified technicians check child-seat installation. An appointment is required.",
+      "url": "https://events.rochester.edu/event/car-seat-check-event-2134",
+      "status": [
+        "FREE",
+        "RSVP REQUIRED"
+      ],
+      "pick": false,
+      "id": "30-car-seat-check"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ARTS",
+      "title": "Recent Acquisitions: 2020–Present, Part I",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "A selection of works added to the museum’s collection since 2020.",
+      "url": "https://mag.rochester.edu/exhibitions/recent-acquisitions-part-1/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "30-recent-acquisitions-2020-present-part-i"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ARTS",
+      "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "Two moving-image installations by the contemporary Chinese artist.",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "30-cao-fei-duotopia-vol-1-and-vol-2"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ARTS",
+      "title": "Hugo McCloud: to everything there is a season",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Docent Gallery",
+      "description": "Works made with materials including reclaimed plastic, tar paper and foil.",
+      "url": "https://mag.rochester.edu/exhibitions/hugo-mccloud/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "30-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "OTHER CAMPUS EVENTS",
+      "title": "Toastmasters: Daybreakers Club",
+      "when_where": "7:30–9:00 AM · School of Medicine and Dentistry, Louise Slaughter Conference Room 1.9555",
+      "description": "Public-speaking practice; the organizer’s series page lists this New Year’s Eve meeting.",
+      "url": "https://events.rochester.edu/event/toastmasters-daybreakers-club-9299",
+      "status": [],
+      "pick": false,
+      "id": "31-toastmasters-daybreakers-club"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "ARTS",
+      "title": "Recent Acquisitions: 2020–Present, Part I",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "A selection of works added to the museum’s collection since 2020.",
+      "url": "https://mag.rochester.edu/exhibitions/recent-acquisitions-part-1/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "31-recent-acquisitions-2020-present-part-i"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "ARTS",
+      "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "description": "Two moving-image installations by the contemporary Chinese artist.",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "31-cao-fei-duotopia-vol-1-and-vol-2"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "ARTS",
+      "title": "Hugo McCloud: to everything there is a season",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Docent Gallery",
+      "description": "Works made with materials including reclaimed plastic, tar paper and foil.",
+      "url": "https://mag.rochester.edu/exhibitions/hugo-mccloud/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "31-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "MUSIC",
+      "title": "Singing bowls meditation with Sean Mulligan",
+      "when_where": "1:00–2:00 PM · Strong Memorial Hospital Interfaith Chapel, near Miner Library",
+      "description": "Drop in for short guided meditations with singing bowls and shruti box. No musical experience needed.",
+      "url": "https://events.rochester.edu/event/smh-interfaith-chapelsinging-bowls-meditation-with-sean-mulligan-7388",
+      "status": [],
+      "pick": true,
+      "id": "31-singing-bowls-meditation-with-sean-mulligan"
+    }
+  ],
+  "source_health": [
+    "Central calendar: direct day HTML and the date-window Localist API could not be retrieved; no API pages were available to paginate. Dated University calendar snapshots and organizer listings supplied the alternatives. Coverage is not exhaustive; some direct event URLs could be identified only through indexed copies.",
+    "Athletics: official sport schedules yielded no confirmed UR varsity contests. The composite service could not be retrieved and live coverage was stale. The 2026 men’s soccer schedule snapshot was older; no late-December match was confirmed. Bills Day is an independently confirmed, UR-sponsored professional game.",
+    "Student activities: the CCC mobile feed could not be retrieved, and public CCC/Wilson Commons and Late Night pages did not expose a dated in-window event. Sign-in-only or dynamically loaded listings are not covered.",
+    "Music, performing arts and academic departments: Eastman’s main calendar and direct listings supplied the December 27 programs. Arthur Satz Music, Economics workshops and Wallis, Simon, Humanities, Goergen, International Theatre and Dance/Movement produced no additional confirmed in-window event; standing schedules, older snapshots, and dynamic listings were not treated as proof of absence. The separate Sloan venue listing was not retrievable; Eastman and Theatre were used as alternatives. Meliora Weekend does not fall in this window.",
+    "River Campus Libraries: the venue/group feed could not be retrieved; the library’s own notice confirms closure December 24–January 3 except for Gleason’s 24/7 study space. Miner Library at URMC is separate.",
+    "MAG holiday hours: the museum confirms 3 PM closing December 24, closure December 25, and 5 PM closing December 31. These override generic 8 PM calendar instances. The December 31 6:45 PM tour was omitted because it falls after closing and no exception was verified.",
+    "URMC: the recurring December 25 employee screening appears in a University calendar snapshot, but a separate Christmas Day confirmation was not available. Verify before traveling. Some public listings do not state price or registration; those fields are not guessed."
+  ]
+}

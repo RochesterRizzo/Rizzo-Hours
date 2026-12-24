@@ -3,7 +3,7 @@
   "week_end": "2026-12-31",
   "timezone": "America/New_York",
   "generated": "2026-12-24",
-  "event_count": 34,
+  "event_count": 44,
   "staff_picks": [
     "Christmas Eve jazz with Bob Pizzutiello",
     "Mindful MAGiC: Sonic Yoga",
@@ -55,9 +55,9 @@
       "date": "2026-12-24",
       "category": "ARTS",
       "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
-      "when_where": "11:00 AM–3:00 PM · Memorial Art Gallery",
+      "when_where": "11:00 AM–3:00 PM · Memorial Art Gallery, Media Arts Watch Gallery",
       "description": "Two moving-image installations by the contemporary Chinese artist.",
-      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei/",
       "status": [
         "INCLUDED WITH ADMISSION"
       ],
@@ -76,6 +76,32 @@
       ],
       "pick": false,
       "id": "24-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "ARTS",
+      "title": "Käthe Kollwitz: Prints from MAG’s Permanent Collection",
+      "when_where": "11:00 AM–3:00 PM · Memorial Art Gallery, Lockhart Gallery",
+      "description": "Prints by the German artist from MAG’s collection.",
+      "url": "https://mag.rochester.edu/exhibitions/kathe-kollwitz/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "24-kathe-kollwitz"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "ARTS",
+      "title": "Avinash Kumar’s Illusionary Odyssey",
+      "when_where": "11:00 AM–3:00 PM · Memorial Art Gallery, Hurlbut Gallery",
+      "description": "A digital artwork that plays with geometry and visual perception.",
+      "url": "https://mag.rochester.edu/exhibitions/avinash-kumar/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "24-avinash-kumar"
     },
     {
       "date": "2026-12-24",
@@ -131,9 +157,9 @@
       "date": "2026-12-26",
       "category": "ARTS",
       "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
-      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Media Arts Watch Gallery",
       "description": "Two moving-image installations by the contemporary Chinese artist.",
-      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei/",
       "status": [
         "INCLUDED WITH ADMISSION"
       ],
@@ -152,6 +178,32 @@
       ],
       "pick": false,
       "id": "26-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ARTS",
+      "title": "Käthe Kollwitz: Prints from MAG’s Permanent Collection",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Lockhart Gallery",
+      "description": "Prints by the German artist from MAG’s collection.",
+      "url": "https://mag.rochester.edu/exhibitions/kathe-kollwitz/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "26-kathe-kollwitz"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "ARTS",
+      "title": "Avinash Kumar’s Illusionary Odyssey",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Hurlbut Gallery",
+      "description": "A digital artwork that plays with geometry and visual perception.",
+      "url": "https://mag.rochester.edu/exhibitions/avinash-kumar/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "26-avinash-kumar"
     },
     {
       "date": "2026-12-26",
@@ -183,9 +235,9 @@
       "date": "2026-12-27",
       "category": "ARTS",
       "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
-      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Media Arts Watch Gallery",
       "description": "Two moving-image installations by the contemporary Chinese artist.",
-      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei/",
       "status": [
         "INCLUDED WITH ADMISSION"
       ],
@@ -204,6 +256,32 @@
       ],
       "pick": false,
       "id": "27-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ARTS",
+      "title": "Käthe Kollwitz: Prints from MAG’s Permanent Collection",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Lockhart Gallery",
+      "description": "Prints by the German artist from MAG’s collection.",
+      "url": "https://mag.rochester.edu/exhibitions/kathe-kollwitz/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "27-kathe-kollwitz"
+    },
+    {
+      "date": "2026-12-27",
+      "category": "ARTS",
+      "title": "Avinash Kumar’s Illusionary Odyssey",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Hurlbut Gallery",
+      "description": "A digital artwork that plays with geometry and visual perception.",
+      "url": "https://mag.rochester.edu/exhibitions/avinash-kumar/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "27-avinash-kumar"
     },
     {
       "date": "2026-12-27",
@@ -364,9 +442,9 @@
       "date": "2026-12-30",
       "category": "ARTS",
       "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
-      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Media Arts Watch Gallery",
       "description": "Two moving-image installations by the contemporary Chinese artist.",
-      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei/",
       "status": [
         "INCLUDED WITH ADMISSION"
       ],
@@ -385,6 +463,32 @@
       ],
       "pick": false,
       "id": "30-hugo-mccloud-to-everything-there-is-a-season"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ARTS",
+      "title": "Käthe Kollwitz: Prints from MAG’s Permanent Collection",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Lockhart Gallery",
+      "description": "Prints by the German artist from MAG’s collection.",
+      "url": "https://mag.rochester.edu/exhibitions/kathe-kollwitz/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "30-kathe-kollwitz"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "ARTS",
+      "title": "Avinash Kumar’s Illusionary Odyssey",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Hurlbut Gallery",
+      "description": "A digital artwork that plays with geometry and visual perception.",
+      "url": "https://mag.rochester.edu/exhibitions/avinash-kumar/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "30-avinash-kumar"
     },
     {
       "date": "2026-12-31",
@@ -414,9 +518,9 @@
       "date": "2026-12-31",
       "category": "ARTS",
       "title": "Cao Fei: Duotopia Vol. 1 and Vol. 2",
-      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Media Arts Watch Gallery",
       "description": "Two moving-image installations by the contemporary Chinese artist.",
-      "url": "https://mag.rochester.edu/exhibitions/cao-fei-duotopia-vol-1-and-vol-2/",
+      "url": "https://mag.rochester.edu/exhibitions/cao-fei/",
       "status": [
         "INCLUDED WITH ADMISSION"
       ],
@@ -438,6 +542,32 @@
     },
     {
       "date": "2026-12-31",
+      "category": "ARTS",
+      "title": "Käthe Kollwitz: Prints from MAG’s Permanent Collection",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Lockhart Gallery",
+      "description": "Prints by the German artist from MAG’s collection.",
+      "url": "https://mag.rochester.edu/exhibitions/kathe-kollwitz/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "31-kathe-kollwitz"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "ARTS",
+      "title": "Avinash Kumar’s Illusionary Odyssey",
+      "when_where": "11:00 AM–5:00 PM · Memorial Art Gallery, Hurlbut Gallery",
+      "description": "A digital artwork that plays with geometry and visual perception.",
+      "url": "https://mag.rochester.edu/exhibitions/avinash-kumar/",
+      "status": [
+        "INCLUDED WITH ADMISSION"
+      ],
+      "pick": false,
+      "id": "31-avinash-kumar"
+    },
+    {
+      "date": "2026-12-31",
       "category": "MUSIC",
       "title": "Singing bowls meditation with Sean Mulligan",
       "when_where": "1:00–2:00 PM · Strong Memorial Hospital Interfaith Chapel, near Miner Library",
@@ -452,7 +582,7 @@
     "Central calendar: direct day HTML and the date-window Localist API could not be retrieved; no API pages were available to paginate. Dated University calendar snapshots and organizer listings supplied the alternatives. Coverage is not exhaustive; some direct event URLs could be identified only through indexed copies.",
     "Athletics: official sport schedules yielded no confirmed UR varsity contests. The composite service could not be retrieved and live coverage was stale. The 2026 men’s soccer schedule snapshot was older; no late-December match was confirmed. Bills Day is an independently confirmed, UR-sponsored professional game.",
     "Student activities: the CCC mobile feed could not be retrieved, and public CCC/Wilson Commons and Late Night pages did not expose a dated in-window event. Sign-in-only or dynamically loaded listings are not covered.",
-    "Music, performing arts and academic departments: Eastman’s main calendar and direct listings supplied the December 27 programs. Arthur Satz Music, Economics workshops and Wallis, Simon, Humanities, Goergen, International Theatre and Dance/Movement produced no additional confirmed in-window event; standing schedules, older snapshots, and dynamic listings were not treated as proof of absence. The separate Sloan venue listing was not retrievable; Eastman and Theatre were used as alternatives. Meliora Weekend does not fall in this window.",
+    "Music, performing arts and academic departments: Eastman’s main calendar and direct listings supplied the December 27 programs. Arthur Satz Music, Economics workshops and Wallis, Simon, Humanities, Goergen, International Theatre and Dance/Movement produced no additional confirmed in-window event; standing schedules, older snapshots, and dynamic listings were not treated as proof of absence. Sloan’s indexed venue copy was older and did not confirm an in-window event; Eastman and Theatre were used as alternatives. Meliora Weekend does not fall in this window.",
     "River Campus Libraries: the venue/group feed could not be retrieved; the library’s own notice confirms closure December 24–January 3 except for Gleason’s 24/7 study space. Miner Library at URMC is separate.",
     "MAG holiday hours: the museum confirms 3 PM closing December 24, closure December 25, and 5 PM closing December 31. These override generic 8 PM calendar instances. The December 31 6:45 PM tour was omitted because it falls after closing and no exception was verified.",
     "URMC: the recurring December 25 employee screening appears in a University calendar snapshot, but a separate Christmas Day confirmation was not available. Verify before traveling. Some public listings do not state price or registration; those fields are not guessed."
